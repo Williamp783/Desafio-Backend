@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackChatHT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6bbf4007569a0849c8ba01c6e1e484933dc7a58d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f2b47e6602d02a8e1119ad0a5d2594232d317ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackChatHT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackChatHT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
